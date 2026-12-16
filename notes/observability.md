@@ -200,6 +200,7 @@ Related material in this library:
 - 📗 **[Release It! — Michael Nygard](../books/)** — stability patterns and what production failure actually looks like.
 - 📝 **[Loop Engineering](loop-engineering.md)** — *"read the traces"* is the same instinct applied to agents: debug from the transcript, not by re-running experiments.
 - 📝 **[Caching Strategies](caching-strategies.md)** — hit rate and eviction rate are exactly the kind of metrics this note is about.
+- 📝 **[Agent Observability](agent-observability.md)** — the same traces for AI agents: model and tool spans, OpenTelemetry's GenAI conventions, and scores attached to traces (Braintrust, LangWatch, Langfuse).
 
 ### Primary references
 

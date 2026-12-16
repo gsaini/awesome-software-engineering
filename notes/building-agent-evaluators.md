@@ -207,6 +207,7 @@ Run this over the versioned eval set, aggregate, and gate the release on it. Wir
 Related material in this library:
 
 - 📝 **[Loop Engineering](loop-engineering.md)** — the *why*: separate roles, contract-first, eval integration. This note is the *how* for the verifier half.
+- 📝 **[Agent Observability](agent-observability.md)** — where eval cases come from: production traces, online scoring, and the trace → dataset → CI loop in tools like Braintrust and LangWatch.
 - 📗 **[AI Engineering — Chip Huyen](../books/)** — production evaluation of foundation-model apps, end to end.
 - 📗 **[Designing Machine Learning Systems — Chip Huyen](../books/)** — evaluation, monitoring, and data flywheels.
 - 📘 **[The New SDLC With Vibe Coding](../whitepapers/ai-agentic-engineering/)** — where verification fits in agentic engineering.
