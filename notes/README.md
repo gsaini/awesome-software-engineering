@@ -42,6 +42,7 @@ Levels: 🟢 Beginner · 🟡 Intermediate · 🔴 Advanced.
 | [Database Transactions & Isolation Levels](database-transactions-isolation.md) | 🟡 | ACID, the concurrency anomalies, the four isolation levels, locking vs. MVCC, snapshot isolation & write skew, and real-engine defaults. |
 | [Caching Strategies & Invalidation](caching-strategies.md) | 🟡 | Where caches live, read/write patterns (cache-aside, write-through/back), eviction, invalidation approaches, the stampede/penetration/avalanche failure modes, and staleness. |
 | [Database Sharding & Partitioning](database-sharding-partitioning.md) | 🔴 | Splitting data across nodes to scale — range/hash/consistent-hashing/directory strategies, choosing the shard key, hotspots & skew, rebalancing, request routing, and the cross-shard hard parts. |
+| [Apache Superset](apache-superset.md) | 🟡 | Open-source BI as a thin SQL layer over your warehouse — architecture (Flask, metadata DB, Redis cache, Celery workers), database → dataset → chart → dashboard, SQL Lab & Jinja templating, where dashboard time goes, roles/RLS/guest-token embedding, alerts & reports, what's new in 6.0/6.1 (theming, sqlglot, extensions, MCP service), running it, and vs. Metabase/Looker/Power BI. |
 
 ## ⚙️ Systems, Reliability & Operations
 

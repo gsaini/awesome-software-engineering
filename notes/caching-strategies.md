@@ -174,6 +174,7 @@ Defenses:
 Related material in this library:
 
 - 📝 **[Database Indexing](database-indexing.md)** & **[Transactions & Isolation Levels](database-transactions-isolation.md)** — the same read-vs-write and consistency trade-offs from the storage side.
+- 📝 **[Apache Superset](apache-superset.md)** — a worked case: per-chart cache timeouts, cache warm-up after the nightly load, and why a cold dashboard is twenty warehouse queries.
 - 📗 **[Designing Data-Intensive Applications — Martin Kleppmann](../books/)** — replication, consistency, and derived data (a cache is derived data).
 - 🎓 **[System Design Primer](../courses/)** — has an excellent, diagram-heavy caching section with these exact patterns.
 - 📄 **[The Log — Jay Kreps](../papers/)** — the backbone of event-driven (CDC) cache invalidation.
